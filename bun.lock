@@ -9,7 +9,7 @@
       },
       "devDependencies": {
         "@biomejs/biome": "2.6.12",
-        "@laravel/vite-plugin-wayfinder": "0.1.11",
+        "@laravel/vite-plugin-wayfinder": "0.1.15",
         "@tailwindcss/vite": "4.3.5",
         "@types/node": "26.6.12",
         "@vitejs/plugin-vue": "6.1.2",
@@ -69,7 +69,7 @@
 
     "@jridgewell/trace-mapping": ["@jridgewell/trace-mapping@0.3.31", "", { "dependencies": { "@jridgewell/resolve-uri": "^3.1.0", "@jridgewell/sourcemap-codec": "^1.4.14" } }, "sha512-zzNR+SdQSDJzc8joaeP8QQoCQr8NuYx2dIIytl1QeBEZHJ9uW6hebsrYgbz8hJwUQao3TWCMtmfV8Nu1twOLAw=="],
 
-    "@laravel/vite-plugin-wayfinder": ["@laravel/vite-plugin-wayfinder@0.1.11", "", {}, "sha512-KU7g7+2aVs3OzvdD9RtZaIwh2Bydk/bCzjFDz8G+G6QfloTJpmgF9jTJrrlyqGspi8DhgNYGzSReMwHQKY2OCg=="],
+    "@laravel/vite-plugin-wayfinder": ["@laravel/vite-plugin-wayfinder@0.1.15", "", {}, "sha512-CVHiXo2BjP4jvALDhlscCt7d3vNSf5LKiaSBi+b1wmfSaFXXZOzYVgJ4qQqHVc4T+3Kih2uSJkVXPdYx59UflQ=="],
 
     "@oxc-project/types": ["@oxc-project/types@0.163.0", "", {}, "sha512-qhrnX/CaAe5hmDfzReWpZifJ7hJ7hfR4ChsDF355GjyoQAJjB2wXy5aFvJqpNCu1sEevUO45REl7JgtF1X+y8w=="],
 
